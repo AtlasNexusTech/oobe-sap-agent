@@ -1,0 +1,23 @@
+{
+  "name": "oobe-sap-agent",
+  "version": "1.0.0",
+  "description": "Autonomous SAP Agent for OOBE × Ace Data Cloud Bounty — Solana mainnet agent with x402 payments",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "register": "npx tsx src/register-agent.ts",
+    "workflow": "npx tsx src/workflow.ts",
+    "setup": "npx tsx src/setup.ts"
+  },
+  "dependencies": {
+    "@oobe-protocol-labs/synapse-client-sdk": "^2.0.0",
+    "@oobe-protocol-labs/synapse-sap-sdk": "latest",
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.95.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0"
+  }
+}
